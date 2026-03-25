@@ -1,0 +1,27 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Backup files
+bak/**
+
+# Godot auto-generated
+*.import
+*.uid
+export_presets.cfg
+
+# Mono/.NET
+.mono/
+data_*/
+mono_crash.*.json
+
+# OS generated
+.DS_Store
+Thumbs.db
+__MACOSX/
+
+# IDE
+.vscode/
+*.swp
+*.swo
+*~
