@@ -1,0 +1,7 @@
+[gd_scene load_steps=2 format=3 uid="uid://collectible"]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/Collectible.png" id="1"]
+
+[node name="Collectible" type="Sprite2D"]
+texture = ExtResource("1")
+scale = Vector2(2, 2)

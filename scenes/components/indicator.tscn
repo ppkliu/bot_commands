@@ -1,0 +1,8 @@
+[gd_scene load_steps=2 format=3 uid="uid://indicator"]
+
+[ext_resource type="Texture2D" path="res://assets/sprites/Indicator_Needle.png" id="1"]
+
+[node name="Indicator" type="Sprite2D"]
+texture = ExtResource("1")
+scale = Vector2(2, 2)
+visible = false
